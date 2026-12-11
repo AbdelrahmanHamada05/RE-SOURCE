@@ -8,7 +8,7 @@ a simulated lunar outpost mission. The opening story leads into a
 no-consumption spacecraft tutorial (Day 0), then a seven-day survival
 simulation (Days 1-7).
 
-🏆 **Achievement: Winner — NASA Space Apps Challenge Cairo 2026.**
+🏆 **Achievement: Local Winner — NASA Space Apps Challenge Cairo 2026.**
 
 The game's resource categories, system interactions, and survival
 mechanics are informed by established human-spaceflight life-support
